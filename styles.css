@@ -1,3 +1,69 @@
-h1{
-    color: red;
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=League+Spartan:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+     font-family: "Roboto", sans-serif;
+}
+.material-symbols-outlined {
+    font-variation-settings:
+      "FILL" 0,
+      "wght" 400,
+      "GRAD" 0,
+      "opsz" 24;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* header css */
+.top-navbar{
+    text-align: center;
+    font-size: 14px;
+    padding-block: 12px;
+    background-color: #d2ff00;
+    color: #1c2200;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+.bottom-navbar{
+    background-color: #1c2200;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 12px;
+}
+.navbar a{
+    text-decoration: none;
+    color: #d2ff00;
+    font-size: 12px;
+    font-weight: 700;
+}
+.nav-left-link{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+}
+.logo img{
+    width: 41px;
+}
+.nav-right-link{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+}
+.nav-right-link select{
+    background-color: #1c2200;
+    color: #d2ff00;
+    border: none;
 }
